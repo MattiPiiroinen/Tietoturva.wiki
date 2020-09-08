@@ -22,3 +22,5 @@ $Tiedosto = Read-Host "Mihin tallennetaan, anna polku ja nimi"
 # Luodaan kaikki GPO:t sisältävä HTML- raportti
 
 Get-GPOReport -All -ReportType html -Path $Tiedosto
+```
+Viimeisin raportti: https://github.com/MattiPiiroinen/Tietoturva/blob/master/GPO-raportti.html

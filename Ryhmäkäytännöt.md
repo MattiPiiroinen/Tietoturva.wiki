@@ -1,6 +1,6 @@
 # Toimialueen ryhmäkäytäntö (Default Domain Policy)
 
-Toimialueen koskevaan ryhmäkäytäntön tehtiin seuraavat muutokset:
+**Toimialueen koskevaan ryhmäkäytäntön tehtiin seuraavat muutokset:**
 
 * Tili lukittuu kolmesta virheellisestä salasanasta
 * Lukituksen voidaan avata vain järjestelmänvalvojan toimesta

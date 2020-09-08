@@ -9,7 +9,7 @@
 
 ## Skripti ryhmäkäytäntöjen dokumentointi
 
-Ryhmäkäytännöt voi dokumentoida skriptin avulla:
+Ryhmäkäytännöt voi dokumentoida skriptin `GPO-ryhmät.ps1` avulla:
 
 ```Powershell
 

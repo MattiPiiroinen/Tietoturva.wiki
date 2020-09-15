@@ -23,4 +23,4 @@ $Tiedosto = Read-Host "Mihin tallennetaan, anna polku ja nimi"
 
 Get-GPOReport -All -ReportType html -Path $Tiedosto
 ```
-Viimeisin raportti: https://github.com/MattiPiiroinen/Tietoturva/blob/master/GPO-raportti.html
+Viimeisin raportti: https://github.com/MattiPiiroinen/Tietoturva/blob/master/Docs/GPO-raportti.html

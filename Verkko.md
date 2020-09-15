@@ -3,3 +3,5 @@
 
 
 ![verkko](https://github.com/MattiPiiroinen/Tietoturva/blob/master/Docs/Tietoturva_verkko_diagrammi.png)
+
+[Alkuperäinen kaavio](https://github.com/MattiPiiroinen/Tietoturva/blob/master/Docs/Tietoturva_verkko_diagrammi.drawio)
